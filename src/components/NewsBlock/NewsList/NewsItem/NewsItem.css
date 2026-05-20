@@ -1,0 +1,21 @@
+.news-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.news-item-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.news-item-link {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+.news-item-link:hover {
+  text-decoration: underline;
+}

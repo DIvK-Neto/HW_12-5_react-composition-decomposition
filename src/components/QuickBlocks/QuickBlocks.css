@@ -1,0 +1,15 @@
+.quick-blocks {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.col-left,
+.col-center,
+.col-right {
+  flex: 1;
+}
+
+.block-spacer {
+  margin-top: 30px;
+}

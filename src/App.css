@@ -1,0 +1,23 @@
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  min-width: 800px;
+}
+
+.top-bar {
+  margin-left: 150px;
+}
+
+.content-with-offset {
+  margin-left: 150px;
+}
+
+.currency-block {
+  margin-left: 150px;
+}
+
+.news-block {
+  margin-left: 125px;
+}

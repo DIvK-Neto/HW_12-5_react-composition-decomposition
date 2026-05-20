@@ -1,0 +1,25 @@
+.search-block {
+  margin: 20px 0;
+}
+
+.search-top {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.search-controls {
+  flex: 1;
+}
+
+.search-controls .tabs {
+  margin-bottom: 8px;
+}
+
+.search-hint {
+  margin-top: 8px;
+  text-align: left;
+  font-size: 13px;
+  color: #555;
+  margin-left: 150px;
+}

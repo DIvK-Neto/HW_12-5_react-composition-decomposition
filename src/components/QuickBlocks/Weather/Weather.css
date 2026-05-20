@@ -1,0 +1,41 @@
+.weather-block {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.weather-header {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0057b3;
+  margin-bottom: 8px;
+}
+
+.weather-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.weather-main {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.weather-icon {
+  font-size: 32px;
+}
+
+.temp-value {
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.weather-details {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #555;
+  gap: 2px;
+}

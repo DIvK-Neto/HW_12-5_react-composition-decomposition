@@ -1,0 +1,31 @@
+.currency-item {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.currency-code {
+  font-weight: bold;
+}
+
+.currency-rate {
+  color: #333;
+}
+
+.currency-change {
+  font-size: 12px;
+}
+
+.currency-change.positive {
+  color: green;
+}
+
+.currency-change.negative {
+  color: red;
+}
+
+.currency-dots {
+  font-size: 14px;
+  margin-left: 2px;
+  color: #333;
+}

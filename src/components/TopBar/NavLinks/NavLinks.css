@@ -1,0 +1,15 @@
+.nav-links {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #0057b3;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-link.active {
+  font-weight: bold;
+}

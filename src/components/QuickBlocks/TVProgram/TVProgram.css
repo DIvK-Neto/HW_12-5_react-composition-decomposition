@@ -1,0 +1,63 @@
+.tv-block {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.tv-header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tv-title-text {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0057b3;
+}
+
+.tv-ether-button {
+  background-color: #0057b3;
+  border: none;
+  border-radius: 12px;
+  padding: 2px 8px;
+  color: white;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.button-icon {
+  font-size: 10px;
+}
+
+.tv-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tv-item {
+  font-size: 13px;
+  line-height: 1.4;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tv-time {
+  font-weight: bold;
+  color: #000;
+}
+
+.tv-title {
+  font-weight: bold;
+  color: #000;
+}
+
+.tv-channel {
+  color: #999;
+  font-size: 12px;
+}

@@ -1,0 +1,48 @@
+.ether-block {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.ether-header {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0057b3;
+  margin-bottom: 12px;
+}
+
+.ether-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ether-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ether-icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background-color: #0057b3;
+  border-radius: 50%;
+  font-size: 8px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.ether-title {
+  font-weight: bold;
+  color: #000;
+}
+
+.ether-channel {
+  color: #999;
+  font-size: 12px;
+}

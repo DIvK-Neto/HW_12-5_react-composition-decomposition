@@ -1,0 +1,19 @@
+.search-hint {
+  margin-top: 8px;
+  text-align: left;
+  font-size: 13px;
+  color: #555;
+}
+
+.hint-text {
+  color: #555;
+}
+
+.hint-query {
+  color: #999;
+  cursor: pointer;
+}
+
+.hint-query:hover {
+  text-decoration: underline;
+}

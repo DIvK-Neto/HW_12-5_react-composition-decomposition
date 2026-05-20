@@ -1,0 +1,31 @@
+.visited-block {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.visited-header {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0057b3;
+  margin-bottom: 12px;
+}
+
+.visited-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.visited-item {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.visited-title {
+  font-weight: bold;
+  color: #000;
+}
+
+.visited-text {
+  color: #333;
+}

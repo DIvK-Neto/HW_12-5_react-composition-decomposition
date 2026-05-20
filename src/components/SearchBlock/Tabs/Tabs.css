@@ -1,0 +1,19 @@
+.tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.tab-link {
+  text-decoration: none;
+  color: #0057b3;
+  font-size: 14px;
+}
+
+.tab-link:first-child {
+  font-weight: bold;
+}
+
+.tab-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,16 @@
+.map-block {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.map-title {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0057b3;
+  margin-bottom: 8px;
+}
+
+.map-schedule {
+  font-size: 13px;
+  color: #555;
+}
